@@ -1,0 +1,36 @@
+# 👋 Hola, soy Smok
+
+Hago **ports y juegos para consolas portátiles Linux** con
+[PortMaster](https://portmaster.games): Anbernic H700 (RG40XX H y
+compañía), Knulli, ROCKNIX y ArkOS, mando de verdad y pantalla
+640×480. También algún port a Android para la Retroid.
+
+Cada repo lleva el **cómo se ha hecho completo** —compilación,
+parches, fallos por versión, pruebas y qué queda sin probar— para
+que cualquiera pueda reproducirlo y aprender del proceso. 📚
+
+## 🎮 Ports y juegos
+
+| Proyecto | Qué es |
+|---|---|
+| 🃏 [PokerTH](https://github.com/Smok8/pokerth-portmaster) | Texas Hold'em libre contra bots, en español |
+| ♟️ [PyChess](https://github.com/Smok8/pychess-portmaster) | Ajedrez libre en español, motor integrado y online FICS (experimental) |
+| 🏟️ [OpenArena](https://github.com/Smok8/openarena-portmaster) | FPS de arena ioquake3, bots y twin-stick |
+| 🎯 [AssaultCube](https://github.com/Smok8/assaultcube-portmaster) | FPS rápido contra bots |
+| 🦔 [Hedgewars](https://github.com/Smok8/hedgewars-portmaster) | Artillería por turnos con menú propio para mando |
+| 🚀 [Bitfighter](https://github.com/Smok8/bitfighter-portmaster) | Shooter espacial 2D twin-stick |
+| 🐧 [Extreme Tux Racer](https://github.com/Smok8/extreme-tux-racing-portmaster) | Carreras cuesta abajo con Tux, en español |
+| 🪖 [OpenSoldat POC](https://github.com/Smok8/soldat-poc-portmaster) | Shooter 2D lateral con jetpacks (experimental) |
+| 🃏 [Barajas](https://github.com/Smok8/barajas-portmaster) | Mus, Mus del pueblo, Siete y media… cartas españolas propias en LÖVE |
+| 🎵 [NaviPort](https://github.com/Smok8/naviport) | Cliente Navidrome/Subsonic para PortMaster |
+| 🕹️ [Goody: The Remake](https://github.com/Smok8/goody_the_remake-android-portmaster) | Ports a Android y PortMaster |
+
+## 📦 Instalación
+
+En cada repo, la **release** trae el zip listo: cópialo en
+`ports/autoinstall` de la SD, abre PortMaster y se instala solo.
+
+## 📣 Canal
+
+Novedades, descargas y diario del taller en Telegram:
+**[@smok008](https://t.me/smok008)**.
