@@ -24,7 +24,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 | 🃏 [Barajas](https://github.com/Smok8/barajas-portmaster) | Mus, Mus del pueblo, Siete y media… cartas españolas propias en LÖVE |
 | 💙 [love-portmaster](https://github.com/Smok8/love-portmaster) | Colección LÖVE 11.5: Lady Bug, Not Tetris 2, Ortho Robot, Sienna, NEON PHASE, FLASH-BLIP, UltraBugs y Vector Pinball |
 | 🍃 [Knytt Classic](https://github.com/Smok8/knytt-classic-portmaster) | Exploración atmosférica BYOF (FNA/Mono), probado en consola: el juego gratis de Steam/GOG lo aporta cada usuario |
-| [frogatto-portmaster](https://github.com/Smok8/frogatto-portmaster) | 🐸 Frogatto & Friends — PortMaster v2.5 y Android v0.8, español 100%, stable30 / 60 fps en Retroid |
+| 🐸 [Frogatto & Friends](https://github.com/Smok8/frogatto-portmaster) | PortMaster v2.5 y Android v0.8, español 100%, stable30 / 60 fps en Retroid |
 | 🎵 [NaviPort](https://github.com/Smok8/naviport) | Cliente Navidrome/Subsonic para PortMaster |
 | 🕹️ [Goody: The Remake](https://github.com/Smok8/goody_the_remake-android-portmaster) | Ports a Android y PortMaster |
 
