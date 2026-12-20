@@ -37,3 +37,4 @@ Novedades, descargas y diario del taller en Telegram:
 **[@smok008](https://t.me/smok008)**.
 
 🐍 **Apps Python:** [apps-python-portmaster](https://github.com/Smok8/apps-python-portmaster) — NaviPort, ComicPort, RadioPort y TubePort (versiones mejoradas experimentales, sin probar aún en hardware).
+| [knytt-classic-portmaster](https://github.com/Smok8/knytt-classic-portmaster) | Knytt Classic BYOF (FNA/Mono): el juego gratis de Steam/GOG lo aporta cada usuario |
