@@ -27,6 +27,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 | 🐸 [Frogatto & Friends](https://github.com/Smok8/frogatto-portmaster) | PortMaster v2.5 y Android v0.8, español 100%, stable30 / 60 fps en Retroid |
 | 🎵 [NaviPort](https://github.com/Smok8/naviport) | Cliente Navidrome/Subsonic para PortMaster |
 | 🕹️ [Goody: The Remake](https://github.com/Smok8/goody_the_remake-android-portmaster) | Ports a Android y PortMaster |
+| 🐍 [Apps Python](https://github.com/Smok8/apps-python-portmaster) | NaviPort, ComicPort, RadioPort y TubePort en Python/Pygame para PortMaster, experimentales sin probar en hardware |
 
 ## 📦 Instalación
 
@@ -38,4 +39,3 @@ En cada repo, la **release** trae el zip listo: cópialo en
 Novedades, descargas y diario del taller en Telegram:
 **[@smok008](https://t.me/smok008)**.
 
-🐍 **Apps Python:** [apps-python-portmaster](https://github.com/Smok8/apps-python-portmaster) — NaviPort, ComicPort, RadioPort y TubePort (versiones mejoradas experimentales, sin probar aún en hardware).
