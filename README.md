@@ -22,6 +22,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 | 🐧 [Extreme Tux Racer](https://github.com/Smok8/extreme-tux-racing-portmaster) | Carreras cuesta abajo con Tux, en español |
 | 🪖 [OpenSoldat POC](https://github.com/Smok8/soldat-poc-portmaster) | Shooter 2D lateral con jetpacks (experimental) |
 | 🃏 [Barajas](https://github.com/Smok8/barajas-portmaster) | Mus, Mus del pueblo, Siete y media… cartas españolas propias en LÖVE |
+| 💙 [love-portmaster](https://github.com/Smok8/love-portmaster) | Colección LÖVE 11.5: Lady Bug, Not Tetris 2, Ortho Robot, Sienna, NEON PHASE, FLASH-BLIP, UltraBugs y Vector Pinball |
 | 🎵 [NaviPort](https://github.com/Smok8/naviport) | Cliente Navidrome/Subsonic para PortMaster |
 | 🕹️ [Goody: The Remake](https://github.com/Smok8/goody_the_remake-android-portmaster) | Ports a Android y PortMaster |
 
@@ -36,4 +37,3 @@ Novedades, descargas y diario del taller en Telegram:
 **[@smok008](https://t.me/smok008)**.
 
 🐍 **Apps Python:** [apps-python-portmaster](https://github.com/Smok8/apps-python-portmaster) — NaviPort, ComicPort, RadioPort y TubePort (versiones mejoradas experimentales, sin probar aún en hardware).
-| [love-portmaster](https://github.com/Smok8/love-portmaster) | Colección LÖVE 11.5: Lady Bug, Not Tetris 2, Ortho Robot, Sienna, NEON PHASE, FLASH-BLIP, UltraBugs y Vector Pinball |
