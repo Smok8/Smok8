@@ -32,6 +32,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 | 🌙 [Momodora](https://github.com/Smok8/momodora-portmaster) | Metroidvania BYOF de Steam, v2.8 con box86 + WestonPack32, calidad baja por defecto |
 | ☢️ [Dr. Atominus](https://github.com/Smok8/dratominus-portmaster) | Metroidvania corto BYOF de Steam, v2.2 con box64 + WestonPack, en español |
 | 🏁 [OpenCMR2](https://github.com/Smok8/opencmr2-portmaster) | Colin McRae Rally 2.0 nativo BYOF, v1.6 GLES 3.0 en español |
+| 🐐 [Escape Goat](https://github.com/Smok8/escapegoat-portmaster) | Puzle-plataformas BYOF v1.3, Mono/FNA en español |
 | 🐍 [Apps Python](https://github.com/Smok8/apps-python-portmaster) | NaviPort, ComicPort, RadioPort y TubePort en Python/Pygame para PortMaster, experimentales sin probar en hardware |
 
 ## 📦 Instalación
