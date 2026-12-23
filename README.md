@@ -22,7 +22,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 | 🚀 [Bitfighter](https://github.com/Smok8/bitfighter-portmaster) | Shooter espacial 2D twin-stick |
 | 🐧 [Extreme Tux Racer](https://github.com/Smok8/extreme-tux-racing-portmaster) | Carreras cuesta abajo con Tux, en español |
 | 🪖 [OpenSoldat POC](https://github.com/Smok8/soldat-poc-portmaster) | Shooter 2D lateral con jetpacks (experimental) |
-| 🃏 [Barajas](https://github.com/Smok8/barajas-portmaster) | Seis juegos de cartas españoles en un paquete v2.1 con carga retro: Mus, Brisca, Escoba, Cinquillo… |
+| 🃏 [Barajas](https://github.com/Smok8/barajas-portmaster) | Diez juegos de cartas españoles en un paquete v3: Mus, Brisca, Tute, Chinchón, Pocha, Burro… |
 | 💙 [love-portmaster](https://github.com/Smok8/love-portmaster) | Colección LÖVE 11.5: Lady Bug, Not Tetris 2, Ortho Robot, Sienna, NEON PHASE, FLASH-BLIP, UltraBugs y Vector Pinball |
 | 🍃 [Knytt Classic](https://github.com/Smok8/knytt-classic-portmaster) | Exploración atmosférica BYOF (FNA/Mono), probado en consola: el juego gratis de Steam/GOG lo aporta cada usuario |
 | 🐸 [Frogatto & Friends](https://github.com/Smok8/frogatto-portmaster) | PortMaster v2.5 y Android v0.8, español 100%, stable30 / 60 fps en Retroid |
