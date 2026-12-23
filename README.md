@@ -13,7 +13,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 
 | Proyecto | Qué es |
 |---|---|
-| 👹 [Zandronum + Freedoom](https://github.com/Smok8/zandronum-portmaster) | Doom modernizado: campaña v6.1 local (32 niveles, bots offline) y LAN v7 entre consolas (DM/coop), twin-stick y música OPL |
+| 👹 [Zandronum + Freedoom](https://github.com/Smok8/zandronum-portmaster) | Doom modernizado: campaña v6.1 local (32 niveles, bots offline) y LAN v7 entre consolas y modo con bots (DM/coop), twin-stick y música OPL |
 | 🚀 [M.A.R.S.](https://github.com/Smok8/mars-portmaster) | Shooter espacial 2D con gravedad, bots y coop local v1.3 en español |
 | 🃏 [PokerTH](https://github.com/Smok8/pokerth-portmaster) | Texas Hold'em libre contra bots, en español |
 | ♟️ [PyChess](https://github.com/Smok8/pychess-portmaster) | Ajedrez libre en español, motor integrado y online FICS (experimental) |
