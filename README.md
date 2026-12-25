@@ -13,6 +13,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 
 | Proyecto | Qué es |
 |---|---|
+| 🏎️ [Crash Team Racing](https://github.com/Smok8/ctr-portmaster) | Karts PS1 nativo BYOF v1.5, castellano y voces PAL, GLES3 Mali |
 | 🐐✨ [Escape Goat 2](https://github.com/Smok8/escapegoat2-portmaster) | Puzle-plataformas BYOF v1.7, Mono/FNA, iluminación dinámica, solo en inglés |
 | 💣 [Warmux](https://github.com/Smok8/warmux-portmaster) | Artillería por turnos estilo Worms v1.2: español, IA y hotseat, menús con mando |
 | 👹 [Zandronum + Freedoom](https://github.com/Smok8/zandronum-portmaster) | Doom modernizado: campaña v6.1 local (32 niveles, bots offline) y LAN v7 entre consolas y modo con bots (DM/coop), twin-stick y música OPL |
