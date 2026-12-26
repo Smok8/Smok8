@@ -13,6 +13,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 
 | Proyecto | Qué es |
 |---|---|
+| 🐸 [Kero Blaster](https://github.com/Smok8/keroblaster-portmaster) | Plataformas de Pixel BYOF v2.4 en español, box64+WestonPack |
 | 🏁🌲 [Sega Rally Championship](https://github.com/Smok8/segarally-portmaster) | Arcade Model 2A nativo BYOF v1.5, x2 y menú Select+Y, GLES2 Mali |
 | 🏎️ [Crash Team Racing](https://github.com/Smok8/ctr-portmaster) | Karts PS1 nativo BYOF v1.5, castellano y voces PAL, GLES3 Mali |
 | 🐐✨ [Escape Goat 2](https://github.com/Smok8/escapegoat2-portmaster) | Puzle-plataformas BYOF v1.7, Mono/FNA, iluminación dinámica, solo en inglés |
