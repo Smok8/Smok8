@@ -31,7 +31,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 | 🎲 [Juegos de HeyPuter](https://github.com/Smok8/puter-games-portmaster) | Ajedrez v1.2 con LAN, Solitario v1 (Klondike, Vegas, Spider) y Damas v1 inglesas/españolas con LAN, nativos en español |
 | 🐸 [Kero Blaster](https://github.com/Smok8/keroblaster-portmaster) | Plataformas de Pixel BYOF v2.4 en español, box64+WestonPack |
 | 🍃 [Knytt Classic](https://github.com/Smok8/knytt-classic-portmaster) | Exploración atmosférica BYOF (FNA/Mono), probado en consola: el juego gratis de Steam/GOG lo aporta cada usuario |
-| 💙 [love-portmaster](https://github.com/Smok8/love-portmaster) | Colección LÖVE 11.5: Lady Bug, Not Tetris 2, Ortho Robot, Sienna, NEON PHASE, FLASH-BLIP, UltraBugs y Vector Pinball, Duck Marines EN+ES |
+| 💙 [love-portmaster](https://github.com/Smok8/love-portmaster) | Colección LÖVE 11.5 (10 juegos): Lady Bug, Not Tetris 2, Ortho Robot, Sienna, NEON PHASE, FLASH-BLIP, UltraBugs, Vector Pinball, Duck Marines EN+ES y Cavern en español |
 | 🚀 [M.A.R.S.](https://github.com/Smok8/mars-portmaster) | Shooter espacial 2D con gravedad, bots y coop local v1.3 en español |
 | 🌙 [Momodora](https://github.com/Smok8/momodora-portmaster) | Metroidvania BYOF de Steam, v2.8 con box86 + WestonPack32, calidad baja por defecto |
 | 🎵 [NaviPort](https://github.com/Smok8/naviport) | Cliente Navidrome/Subsonic para PortMaster |
