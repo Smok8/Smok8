@@ -43,7 +43,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 | 🏁 [OpenCMR2](https://github.com/Smok8/opencmr2-portmaster) | Colin McRae Rally 2.0 nativo BYOF, v1.6 GLES 3.0 en español |
 | 🐐 [Escape Goat](https://github.com/Smok8/escapegoat-portmaster) | Puzle-plataformas BYOF v1.3, Mono/FNA en español |
 | 🌌 [Axiom Verge 2](https://github.com/Smok8/axiomverge2-portmaster) | Metroidvania BYOF v1.8, Mono/FNA en español latino |
-🚀 [AstroMenace](https://github.com/Smok8/astromenace-portmaster) — shmup espacial 3D con taller de nave, en español
+| 🚀 [AstroMenace](https://github.com/Smok8/astromenace-portmaster) | Shmup espacial 3D con taller de nave, 15 misiones en español |
 | 🐍 [Apps Python](https://github.com/Smok8/apps-python-portmaster) | NaviPort, ComicPort, RadioPort y TubePort en Python/Pygame para PortMaster, experimentales sin probar en hardware |
 
 ## 📦 Instalación
