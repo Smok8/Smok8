@@ -28,7 +28,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 | 🕹️ [Goody: The Remake](https://github.com/Smok8/goody_the_remake-android-portmaster) | Ports a Android y PortMaster |
 | 🔫 [Gunrunners](https://github.com/Smok8/gunrunners-portmaster) | Jump-n-shoot neón estilo Duke Nukem II, v1.2 ES/EN, 49 niveles |
 | 🦔 [Hedgewars](https://github.com/Smok8/hedgewars-portmaster) | Artillería por turnos con menú propio para mando |
-| 🎲 [Juegos de HeyPuter](https://github.com/Smok8/puter-games-portmaster) | Ajedrez v1.2 con LAN y Solitario v1 (Klondike, Vegas, Spider), nativos en español |
+| 🎲 [Juegos de HeyPuter](https://github.com/Smok8/puter-games-portmaster) | Ajedrez v1.2 con LAN, Solitario v1 (Klondike, Vegas, Spider) y Damas v1 inglesas/españolas con LAN, nativos en español |
 | 🐸 [Kero Blaster](https://github.com/Smok8/keroblaster-portmaster) | Plataformas de Pixel BYOF v2.4 en español, box64+WestonPack |
 | 🍃 [Knytt Classic](https://github.com/Smok8/knytt-classic-portmaster) | Exploración atmosférica BYOF (FNA/Mono), probado en consola: el juego gratis de Steam/GOG lo aporta cada usuario |
 | 💙 [love-portmaster](https://github.com/Smok8/love-portmaster) | Colección LÖVE 11.5: Lady Bug, Not Tetris 2, Ortho Robot, Sienna, NEON PHASE, FLASH-BLIP, UltraBugs y Vector Pinball, Duck Marines EN+ES |
