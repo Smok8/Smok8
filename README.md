@@ -13,7 +13,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 
 | Proyecto | Qué es |
 |---|---|
-| 🎲 [Juegos de Puter](https://github.com/Smok8/puter-games-portmaster) | Ajedrez v1.2 con LAN y Solitario v1 (Klondike, Vegas, Spider), nativos en español |
+| 🎲 [Juegos de HeyPuter](https://github.com/Smok8/puter-games-portmaster) | Ajedrez v1.2 con LAN y Solitario v1 (Klondike, Vegas, Spider), nativos en español |
 | 🏁 [Sega Rally Championship 2](https://github.com/Smok8/segarally2-portmaster) | PC recompilado nativo BYOF v3 en inglés, campeonato 10 años |
 | 🐸 [Kero Blaster](https://github.com/Smok8/keroblaster-portmaster) | Plataformas de Pixel BYOF v2.4 en español, box64+WestonPack |
 | 🏁🌲 [Sega Rally Championship](https://github.com/Smok8/segarally-portmaster) | Arcade Model 2A nativo BYOF v1.5, x2 y menú Select+Y, GLES2 Mali |
