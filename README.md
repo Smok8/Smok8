@@ -20,6 +20,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 | 🚀 [Bitfighter](https://github.com/Smok8/bitfighter-portmaster) | Shooter espacial 2D twin-stick |
 | ♟️ [Colección SciSys](https://github.com/Smok8/scisys-portmaster) | 20 ordenadores dedicados SciSys de los 80, BYOF, MAME recortado con panel original y LEDs |
 | 🏎️ [Crash Team Racing](https://github.com/Smok8/ctr-portmaster) | Karts PS1 nativo BYOF v1.5, castellano y voces PAL, GLES3 Mali |
+| 🪝 [DDNet](https://github.com/Smok8/ddnet-portmaster) | Plataformas cooperativo con gancho en español, servidor local, LAN y online |
 | ☢️ [Dr. Atominus](https://github.com/Smok8/dratominus-portmaster) | Metroidvania corto BYOF de Steam, v2.2 con box64 + WestonPack, en español |
 | 🐐 [Escape Goat](https://github.com/Smok8/escapegoat-portmaster) | Puzle-plataformas BYOF v1.3, Mono/FNA en español |
 | 🐐✨ [Escape Goat 2](https://github.com/Smok8/escapegoat2-portmaster) | Puzle-plataformas BYOF v1.7, Mono/FNA, iluminación dinámica, solo en inglés |
