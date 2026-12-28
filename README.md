@@ -13,7 +13,6 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 
 | Proyecto | Qué es |
 |---|---|
-| 🐍 [Apps Python](https://github.com/Smok8/apps-python-portmaster) | NaviPort, ComicPort, RadioPort y TubePort en Python/Pygame para PortMaster, experimentales sin probar en hardware |
 | 🎯 [AssaultCube](https://github.com/Smok8/assaultcube-portmaster) | FPS rápido contra bots |
 | 🚀 [AstroMenace](https://github.com/Smok8/astromenace-portmaster) | Shmup espacial 3D con taller de nave, 15 misiones en español |
 | 🌌 [Axiom Verge 2](https://github.com/Smok8/axiomverge2-portmaster) | Metroidvania BYOF v1.8, Mono/FNA en español latino |
@@ -46,6 +45,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 | 💣 [Warmux](https://github.com/Smok8/warmux-portmaster) | Artillería por turnos estilo Worms v1.2: español, IA y hotseat, menús con mando |
 | 🧙 [Witch Blast](https://github.com/Smok8/witchblast-portmaster) | Roguelite twin-stick tipo Isaac en español, PortMaster v1.2.1 y Android v0.1 sin probar |
 | 👹 [Zandronum + Freedoom](https://github.com/Smok8/zandronum-portmaster) | Doom modernizado: campaña v6.1 local (32 niveles, bots offline) y LAN v7 entre consolas y modo con bots (DM/coop), twin-stick y música OPL |
+| 🐍 [Apps Python](https://github.com/Smok8/apps-python-portmaster) | NaviPort, ComicPort, RadioPort y TubePort en Python/Pygame para PortMaster, experimentales sin probar en hardware |
 
 ## 📦 Instalación
 
