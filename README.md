@@ -24,6 +24,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 | ☢️ [Dr. Atominus](https://github.com/Smok8/dratominus-portmaster) | Metroidvania corto BYOF de Steam, v2.2 con box64 + WestonPack, en español |
 | 🐐 [Escape Goat](https://github.com/Smok8/escapegoat-portmaster) | Puzle-plataformas BYOF v1.3, Mono/FNA en español |
 | 🐐✨ [Escape Goat 2](https://github.com/Smok8/escapegoat2-portmaster) | Puzle-plataformas BYOF v1.7, Mono/FNA, iluminación dinámica, solo en inglés |
+| 🪖 [ET: Legacy](https://github.com/Smok8/etlegacy-portmaster) | Wolfenstein: Enemy Territory en español con bots, LAN y online (BYOF) |
 | 🐧 [Extreme Tux Racer](https://github.com/Smok8/extreme-tux-racing-portmaster) | Carreras cuesta abajo con Tux, en español |
 | 🐸 [Frogatto & Friends](https://github.com/Smok8/frogatto-portmaster) | PortMaster v2.5 y Android v0.8, español 100%, stable30 / 60 fps en Retroid |
 | 🕹️ [Goody: The Remake](https://github.com/Smok8/goody_the_remake-android-portmaster) | Ports a Android y PortMaster |
