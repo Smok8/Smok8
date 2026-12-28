@@ -19,6 +19,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 | 🌌 [Axiom Verge 2](https://github.com/Smok8/axiomverge2-portmaster) | Metroidvania BYOF v1.8, Mono/FNA en español latino |
 | 🃏 [Barajas](https://github.com/Smok8/barajas-portmaster) | Diez juegos de cartas españoles en un paquete v3: Mus, Brisca, Tute, Chinchón, Pocha, Burro… |
 | 🚀 [Bitfighter](https://github.com/Smok8/bitfighter-portmaster) | Shooter espacial 2D twin-stick |
+| ♟️ [Colección SciSys](https://github.com/Smok8/scisys-portmaster) | 20 ordenadores dedicados SciSys de los 80, BYOF, MAME recortado con panel original y LEDs |
 | 🏎️ [Crash Team Racing](https://github.com/Smok8/ctr-portmaster) | Karts PS1 nativo BYOF v1.5, castellano y voces PAL, GLES3 Mali |
 | ☢️ [Dr. Atominus](https://github.com/Smok8/dratominus-portmaster) | Metroidvania corto BYOF de Steam, v2.2 con box64 + WestonPack, en español |
 | 🐐 [Escape Goat](https://github.com/Smok8/escapegoat-portmaster) | Puzle-plataformas BYOF v1.3, Mono/FNA en español |
