@@ -46,6 +46,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 | 🏁 [Sega Rally Championship 2](https://github.com/Smok8/segarally2-portmaster) | PC recompilado nativo BYOF v3 en inglés, campeonato 10 años |
 | 💣 [Warmux](https://github.com/Smok8/warmux-portmaster) | Artillería por turnos estilo Worms v1.2: español, IA y hotseat, menús con mando |
 | 🧙 [Witch Blast](https://github.com/Smok8/witchblast-portmaster) | Roguelite twin-stick tipo Isaac en español, PortMaster v1.2.1 y Android v0.1 sin probar |
+| 🟣 [World of Padman Android](https://github.com/Smok8/padman-android) | FPS cartoon ioquake3 arm64 con bots, LAN y online (BYOF) |
 | 👹 [Zandronum + Freedoom](https://github.com/Smok8/zandronum-portmaster) | Doom modernizado: campaña v6.1 local (32 niveles, bots offline) y LAN v7 entre consolas y modo con bots (DM/coop), twin-stick y música OPL |
 | 🐍 [Apps Python](https://github.com/Smok8/apps-python-portmaster) | NaviPort, ComicPort, RadioPort y TubePort en Python/Pygame para PortMaster, experimentales sin probar en hardware |
 
