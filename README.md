@@ -31,6 +31,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 | 🔫 [Gunrunners](https://github.com/Smok8/gunrunners-portmaster) | Jump-n-shoot neón estilo Duke Nukem II, v1.2 ES/EN, 49 niveles |
 | 🦔 [Hedgewars](https://github.com/Smok8/hedgewars-portmaster) | Artillería por turnos con menú propio para mando |
 | 🎲 [Juegos de HeyPuter](https://github.com/Smok8/puter-games-portmaster) | Ajedrez v1.2 con LAN, Solitario v1 (Klondike, Vegas, Spider) y Damas v1 inglesas/españolas con LAN, nativos en español |
+| 🍻 [Juegos del bar](https://github.com/Smok8/juegosdelbar-portmaster) | Cuatro en raya, Cubilete y Dominó en LÖVE con IA y LAN |
 | 🐸 [Kero Blaster](https://github.com/Smok8/keroblaster-portmaster) | Plataformas de Pixel BYOF v2.4 en español, box64+WestonPack |
 | 🍃 [Knytt Classic](https://github.com/Smok8/knytt-classic-portmaster) | Exploración atmosférica BYOF (FNA/Mono), probado en consola: el juego gratis de Steam/GOG lo aporta cada usuario |
 | 💙 [love-portmaster](https://github.com/Smok8/love-portmaster) | Colección LÖVE 11.5 (10 juegos): Lady Bug, Not Tetris 2, Ortho Robot, Sienna, NEON PHASE, FLASH-BLIP, UltraBugs, Vector Pinball, Duck Marines EN+ES y Cavern en español |
