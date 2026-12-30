@@ -3,7 +3,7 @@
 Hago **ports y juegos para consolas portátiles Linux** con
 [PortMaster](https://portmaster.games): Anbernic H700 (RG40XX H y
 compañía), Knulli, ROCKNIX y ArkOS, mando de verdad y pantalla
-640×480. También algún port a Android para la Retroid.
+640×480. También algún port a Android para la Retroid Pocket 5 y similares.
 
 Cada repo lleva el **cómo se ha hecho completo** —compilación,
 parches, fallos por versión, pruebas y qué queda sin probar— para
