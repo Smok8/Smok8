@@ -11,44 +11,66 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 
 ## 🎮 Ports y juegos
 
+### 🎯 Acción y disparos
+
 | Proyecto | Qué es |
-|---|---|
+| --- | --- |
 | 🎯 [AssaultCube](https://github.com/Smok8/assaultcube-portmaster) | FPS rápido contra bots |
-| 🚀 [AstroMenace](https://github.com/Smok8/astromenace-portmaster) | Shmup espacial 3D con taller de nave, 15 misiones en español |
-| 🌌 [Axiom Verge 2](https://github.com/Smok8/axiomverge2-portmaster) | Metroidvania BYOF v1.8, Mono/FNA en español latino |
-| 🃏 [Barajas](https://github.com/Smok8/barajas-portmaster) | Diez juegos de cartas españoles en un paquete v3: Mus, Brisca, Tute, Chinchón, Pocha, Burro… |
-| 🚀 [Bitfighter](https://github.com/Smok8/bitfighter-portmaster) | Shooter espacial 2D twin-stick |
-| ♟️ [Colección SciSys](https://github.com/Smok8/scisys-portmaster) | 20 ordenadores dedicados SciSys de los 80, BYOF, MAME recortado con panel original y LEDs |
-| 🏎️ [Crash Team Racing](https://github.com/Smok8/ctr-portmaster) | Karts PS1 nativo BYOF v1.5, castellano y voces PAL, GLES3 Mali |
-| 🪝 [DDNet](https://github.com/Smok8/ddnet-portmaster) | Plataformas cooperativo con gancho en español, servidor local, LAN y online |
-| ☢️ [Dr. Atominus](https://github.com/Smok8/dratominus-portmaster) | Metroidvania corto BYOF de Steam, v2.2 con box64 + WestonPack, en español |
-| 🐐 [Escape Goat](https://github.com/Smok8/escapegoat-portmaster) | Puzle-plataformas BYOF v1.3, Mono/FNA en español |
-| 🐐✨ [Escape Goat 2](https://github.com/Smok8/escapegoat2-portmaster) | Puzle-plataformas BYOF v1.7, Mono/FNA, iluminación dinámica, solo en inglés |
-| 🪖 [ET: Legacy](https://github.com/Smok8/etlegacy-portmaster) | Wolfenstein: Enemy Territory en español con bots, LAN y online (BYOF) |
-| 🐧 [Extreme Tux Racer](https://github.com/Smok8/extreme-tux-racing-portmaster) | Carreras cuesta abajo con Tux, en español |
-| 🐸 [Frogatto & Friends](https://github.com/Smok8/frogatto-portmaster) | PortMaster v2.5 y Android v0.8, español 100%, stable30 / 60 fps en Retroid |
-| 🕹️ [Goody: The Remake](https://github.com/Smok8/goody_the_remake-android-portmaster) | Ports a Android y PortMaster |
+| 🌠 [AstroMenace](https://github.com/Smok8/astromenace-portmaster) | Shmup espacial 3D con taller de nave, 15 misiones en español |
+| 👾 [Bitfighter](https://github.com/Smok8/bitfighter-portmaster) | Shooter espacial 2D twin-stick |
+| 🎖 [ET: Legacy](https://github.com/Smok8/etlegacy-portmaster) | Wolfenstein: Enemy Territory en español con bots, LAN y online (BYOF) |
 | 🔫 [Gunrunners](https://github.com/Smok8/gunrunners-portmaster) | Jump-n-shoot neón estilo Duke Nukem II, v1.2 ES/EN, 49 niveles |
-| 🦔 [Hedgewars](https://github.com/Smok8/hedgewars-portmaster) | Artillería por turnos con menú propio para mando |
-| 🎲 [Juegos de HeyPuter](https://github.com/Smok8/puter-games-portmaster) | Ajedrez v1.2 con LAN, Solitario v1 (Klondike, Vegas, Spider) y Damas v1 inglesas/españolas con LAN, nativos en español |
-| 🍻 [Juegos del bar](https://github.com/Smok8/juegosdelbar-portmaster) | Cuatro en raya, Cubilete, Dominó, Los chinos, Hundir los barcos y Trivial en LÖVE con IA y LAN |
+| 🚀 [M.A.R.S.](https://github.com/Smok8/mars-portmaster) | Shooter espacial 2D con gravedad, bots y coop local v1.3 en español |
+| 🏆 [OpenArena](https://github.com/Smok8/openarena-portmaster) | FPS de arena ioquake3, bots y twin-stick |
+| 💥 [OpenSoldat POC](https://github.com/Smok8/soldat-poc-portmaster) | Shooter 2D lateral con jetpacks (experimental) |
+| 🔮 [Witch Blast](https://github.com/Smok8/witchblast-portmaster) | Roguelite twin-stick tipo Isaac en español, PortMaster v1.2.1 y Android v0.1 sin probar |
+| 🎨 [World of Padman Android](https://github.com/Smok8/padman-android) | FPS cartoon ioquake3 arm64 con bots, LAN y online (BYOF) |
+| 👹 [Zandronum + Freedoom](https://github.com/Smok8/zandronum-portmaster) | Doom modernizado: campaña v6.1 local (32 niveles, bots offline) y LAN v7 entre consolas y modo con bots (DM/coop), twin-stick y música OPL |
+
+### 🌍 Aventura, plataformas y variedad
+
+| Proyecto | Qué es |
+| --- | --- |
+| 🌌 [Axiom Verge 2](https://github.com/Smok8/axiomverge2-portmaster) | Metroidvania BYOF v1.8, Mono/FNA en español latino |
+| 🎣 [DDNet](https://github.com/Smok8/ddnet-portmaster) | Plataformas cooperativo con gancho en español, servidor local, LAN y online |
+| 🤖 [Dr. Atominus](https://github.com/Smok8/dratominus-portmaster) | Metroidvania corto BYOF de Steam, v2.2 con box64 + WestonPack, en español |
+| 🐐 [Escape Goat](https://github.com/Smok8/escapegoat-portmaster) | Puzle-plataformas BYOF v1.3, Mono/FNA en español |
+| ✨ [Escape Goat 2](https://github.com/Smok8/escapegoat2-portmaster) | Puzle-plataformas BYOF v1.7, Mono/FNA, iluminación dinámica, solo en inglés |
+| 🍀 [Frogatto & Friends](https://github.com/Smok8/frogatto-portmaster) | PortMaster v2.5 y Android v0.8, español 100%, stable30 / 60 fps en Retroid |
+| 🏰 [Goody: The Remake](https://github.com/Smok8/goody_the_remake-android-portmaster) | Ports a Android y PortMaster |
 | 🐸 [Kero Blaster](https://github.com/Smok8/keroblaster-portmaster) | Plataformas de Pixel BYOF v2.4 en español, box64+WestonPack |
 | 🍃 [Knytt Classic](https://github.com/Smok8/knytt-classic-portmaster) | Exploración atmosférica BYOF (FNA/Mono), probado en consola: el juego gratis de Steam/GOG lo aporta cada usuario |
 | 💙 [love-portmaster](https://github.com/Smok8/love-portmaster) | Colección LÖVE 11.5 (10 juegos): Lady Bug, Not Tetris 2, Ortho Robot, Sienna, NEON PHASE, FLASH-BLIP, UltraBugs, Vector Pinball, Duck Marines EN+ES y Cavern en español |
-| 🚀 [M.A.R.S.](https://github.com/Smok8/mars-portmaster) | Shooter espacial 2D con gravedad, bots y coop local v1.3 en español |
 | 🌙 [Momodora](https://github.com/Smok8/momodora-portmaster) | Metroidvania BYOF de Steam, v2.8 con box86 + WestonPack32, calidad baja por defecto |
-| 🎵 [NaviPort](https://github.com/Smok8/naviport) | Cliente Navidrome/Subsonic para PortMaster |
-| 🏟️ [OpenArena](https://github.com/Smok8/openarena-portmaster) | FPS de arena ioquake3, bots y twin-stick |
-| 🏁 [OpenCMR2](https://github.com/Smok8/opencmr2-portmaster) | Colin McRae Rally 2.0 nativo BYOF, v1.6 GLES 3.0 en español |
-| 🪖 [OpenSoldat POC](https://github.com/Smok8/soldat-poc-portmaster) | Shooter 2D lateral con jetpacks (experimental) |
-| 🃏 [PokerTH](https://github.com/Smok8/pokerth-portmaster) | Texas Hold'em libre contra bots, en español |
-| ♟️ [PyChess](https://github.com/Smok8/pychess-portmaster) | Ajedrez libre en español, motor integrado y online FICS (experimental) |
-| 🏁🌲 [Sega Rally Championship](https://github.com/Smok8/segarally-portmaster) | Arcade Model 2A nativo BYOF v1.5, x2 y menú Select+Y, GLES2 Mali |
+
+### 🏁 Carreras
+
+| Proyecto | Qué es |
+| --- | --- |
+| 🍌 [Crash Team Racing](https://github.com/Smok8/ctr-portmaster) | Karts PS1 nativo BYOF v1.5, castellano y voces PAL, GLES3 Mali |
+| 🐧 [Extreme Tux Racer](https://github.com/Smok8/extreme-tux-racing-portmaster) | Carreras cuesta abajo con Tux, en español |
+| 🚙 [OpenCMR2](https://github.com/Smok8/opencmr2-portmaster) | Colin McRae Rally 2.0 nativo BYOF, v1.6 GLES 3.0 en español |
+| 🚘 [Sega Rally Championship](https://github.com/Smok8/segarally-portmaster) | Arcade Model 2A nativo BYOF v1.5, x2 y menú Select+Y, GLES2 Mali |
 | 🏁 [Sega Rally Championship 2](https://github.com/Smok8/segarally2-portmaster) | PC recompilado nativo BYOF v3 en inglés, campeonato 10 años |
+
+### 🍺 Mesa, cartas y estrategia
+
+| Proyecto | Qué es |
+| --- | --- |
+| 🃏 [Barajas](https://github.com/Smok8/barajas-portmaster) | Diez juegos de cartas españoles en un paquete v3: Mus, Brisca, Tute, Chinchón, Pocha, Burro… |
+| 👑 [Colección SciSys](https://github.com/Smok8/scisys-portmaster) | 20 ordenadores dedicados SciSys de los 80, BYOF, MAME recortado con panel original y LEDs |
+| 🦔 [Hedgewars](https://github.com/Smok8/hedgewars-portmaster) | Artillería por turnos con menú propio para mando |
+| 🎲 [Juegos de HeyPuter](https://github.com/Smok8/puter-games-portmaster) | Ajedrez v1.2 con LAN, Solitario v1 (Klondike, Vegas, Spider) y Damas v1 inglesas/españolas con LAN, nativos en español |
+| 🍺 [Juegos del bar](https://github.com/Smok8/juegosdelbar-portmaster) | Cuatro en raya, Cubilete, Dominó, Los chinos, Hundir los barcos y Trivial en LÖVE con IA y LAN |
+| 💰 [PokerTH](https://github.com/Smok8/pokerth-portmaster) | Texas Hold'em libre contra bots, en español |
+| 📚 [PyChess](https://github.com/Smok8/pychess-portmaster) | Ajedrez libre en español, motor integrado y online FICS (experimental) |
 | 💣 [Warmux](https://github.com/Smok8/warmux-portmaster) | Artillería por turnos estilo Worms v1.2: español, IA y hotseat, menús con mando |
-| 🧙 [Witch Blast](https://github.com/Smok8/witchblast-portmaster) | Roguelite twin-stick tipo Isaac en español, PortMaster v1.2.1 y Android v0.1 sin probar |
-| 🟣 [World of Padman Android](https://github.com/Smok8/padman-android) | FPS cartoon ioquake3 arm64 con bots, LAN y online (BYOF) |
-| 👹 [Zandronum + Freedoom](https://github.com/Smok8/zandronum-portmaster) | Doom modernizado: campaña v6.1 local (32 niveles, bots offline) y LAN v7 entre consolas y modo con bots (DM/coop), twin-stick y música OPL |
+
+### 📱 Apps y utilidades
+
+| Proyecto | Qué es |
+| --- | --- |
+| 🎵 [NaviPort](https://github.com/Smok8/naviport) | Cliente Navidrome/Subsonic para PortMaster |
 | 🐍 [Apps Python](https://github.com/Smok8/apps-python-portmaster) | NaviPort, ComicPort, RadioPort y TubePort en Python/Pygame para PortMaster, experimentales sin probar en hardware |
 
 ## 📦 Instalación
