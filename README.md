@@ -63,7 +63,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 | 👑 [Colección SciSys](https://github.com/Smok8/scisys-portmaster) | 20 ordenadores dedicados SciSys de los 80, BYOF, MAME recortado con panel original y LEDs |
 | 🦔 [Hedgewars](https://github.com/Smok8/hedgewars-portmaster) | Artillería por turnos con menú propio para mando |
 | 🎲 [Juegos de HeyPuter](https://github.com/Smok8/puter-games-portmaster) | Ajedrez v1.2 con LAN, Solitario v1 (Klondike, Vegas, Spider) y Damas v1 inglesas/españolas con LAN, nativos en español |
-| 🍺 [Juegos del bar](https://github.com/Smok8/juegosdelbar-portmaster) | Cuatro en raya, Cubilete, Dominó, Los chinos, Hundir los barcos y Trivial en LÖVE con IA y LAN |
+| 🍺 [Juegos del bar](https://github.com/Smok8/juegosdelbar-portmaster) | Cuatro en raya, Cubilete, Dominó, Los chinos, Hundir los barcos, Trivial y Diana electrónica en LÖVE con IA y LAN |
 | 💰 [PokerTH](https://github.com/Smok8/pokerth-portmaster) | Texas Hold'em libre contra bots, en español |
 | 📚 [PyChess](https://github.com/Smok8/pychess-portmaster) | Ajedrez libre en español, motor integrado y online FICS (experimental) |
 | 💣 [Warmux](https://github.com/Smok8/warmux-portmaster) | Artillería por turnos estilo Worms v1.2: español, IA y hotseat, menús con mando |
