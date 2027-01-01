@@ -19,7 +19,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 | 🌠 [AstroMenace](https://github.com/Smok8/astromenace-portmaster) | Shmup espacial 3D con taller de nave, 15 misiones en español |
 | 👾 [Bitfighter](https://github.com/Smok8/bitfighter-portmaster) | Shooter espacial 2D twin-stick |
 | 🎖 [ET: Legacy](https://github.com/Smok8/etlegacy-portmaster) | Wolfenstein: Enemy Territory en español con bots, LAN y online (BYOF) |
-| 🪖 [GunRun](https://github.com/Smok8/gunrun-portmaster) | Metal Slug 1, 2, 2 Turbo, X, 3, 4 y 5 recompilados para PortMaster, beta BYOF sin ROM |
+| 🔫 [GunRun](https://github.com/Smok8/gunrun-portmaster) | Metal Slug 1, 2, 2 Turbo, X, 3, 4 y 5 recompilados para PortMaster, beta BYOF sin ROM |
 | 🔫 [Gunrunners](https://github.com/Smok8/gunrunners-portmaster) | Jump-n-shoot neón estilo Duke Nukem II, v1.2 ES/EN, 49 niveles |
 | 🚀 [M.A.R.S.](https://github.com/Smok8/mars-portmaster) | Shooter espacial 2D con gravedad, bots y coop local v1.3 en español |
 | 🏆 [OpenArena](https://github.com/Smok8/openarena-portmaster) | FPS de arena ioquake3, bots y twin-stick |
