@@ -24,6 +24,7 @@ que cualquiera pueda reproducirlo y aprender del proceso. 📚
 | 🚀 [M.A.R.S.](https://github.com/Smok8/mars-portmaster) | Shooter espacial 2D con gravedad, bots y coop local v1.3 en español |
 | 🏆 [OpenArena](https://github.com/Smok8/openarena-portmaster) | FPS de arena ioquake3, bots y twin-stick |
 | 💥 [OpenSoldat POC](https://github.com/Smok8/soldat-poc-portmaster) | Shooter 2D lateral con jetpacks (experimental) |
+| 👊 [Street Fighter III Portable](https://github.com/Smok8/sf3comp-portmaster) | Trilogía SFIII recompilada para PortMaster, BYOF sin ROM |
 | ⭐ [Saint Seiya: The Hades Android](https://github.com/Smok8/saintseiya-hades-android) | Lucha PS2 recompilada nativa arm64 v1.0, 16:9 60 Hz x3, castellano (BYOF) |
 | 🔮 [Witch Blast](https://github.com/Smok8/witchblast-portmaster) | Roguelite twin-stick tipo Isaac en español, PortMaster v1.2.1 y Android v0.1 sin probar |
 | 🎨 [World of Padman Android](https://github.com/Smok8/padman-android) | FPS cartoon ioquake3 arm64 con bots, LAN y online (BYOF) |
